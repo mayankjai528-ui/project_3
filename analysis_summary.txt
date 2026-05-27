@@ -1,0 +1,10 @@
+Loaded 1200 rows from Dataset for Data Analytics.xlsx
+Total revenue: 1264761.96
+Mean order value: 1053.97
+
+Top 5 products by revenue:
+  Chair: 195620.11 (178 orders)
+  Printer: 195612.61 (181 orders)
+  Laptop: 192126.56 (173 orders)
+  Tablet: 186568.95 (179 orders)
+  Monitor: 175651.41 (163 orders)
